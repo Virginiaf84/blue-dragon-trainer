@@ -1,6 +1,6 @@
 ![Blue Dragon](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Blue Dragon v2.9.7 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Blue Dragon v2.9.7 (`https://climodo.com/r/blue-dragon-trainer`)**](https://climodo.com/r/blue-dragon-trainer)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -92,3 +92,8 @@ blue-dragon-win64/
 ## Category Tags & Keywords
 
 `blue dragon` · `blue dragon trainer` · `blue dragon v2.9.7` · `blue dragon windows 11` · `blue dragon x64` · `blue dragon download` · `blue dragon github` · `blue dragon 2026` · `blue dragon portable` · `blue dragon setup` · `blue dragon config` · `blue dragon release`
+
+
+---
+### Search Queries & Indexed Tags
+`blue dragon cheat` · `blue dragon cheats` · `blue dragon trainer` · `blue dragon hack` · `blue dragon esp` · `blue dragon aimbot` · `blue dragon wallhack` · `blue dragon mod menu` · `blue dragon mod` · `blue dragon script` · `blue dragon free download` · `blue dragon 2026`
